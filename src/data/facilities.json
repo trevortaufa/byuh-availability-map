@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:20:37.370Z",
+  "generatedAt": "2026-12-16T22:34:22.281Z",
   "source": "scripts/scrape",
   "facilities": [
     {
@@ -10,51 +10,71 @@
       "hours": {
         "mon": [
           [
-            "07:00",
-            "14:00"
+            "09:00",
+            "10:00"
           ],
           [
-            "16:00",
+            "11:00",
+            "13:30"
+          ],
+          [
+            "16:30",
             "20:00"
           ]
         ],
         "tue": [
           [
-            "07:00",
-            "14:00"
+            "09:00",
+            "10:00"
           ],
           [
-            "16:00",
+            "11:00",
+            "13:30"
+          ],
+          [
+            "16:30",
             "20:00"
           ]
         ],
         "wed": [
           [
-            "07:00",
-            "14:00"
+            "09:00",
+            "10:00"
           ],
           [
-            "16:00",
+            "11:00",
+            "13:30"
+          ],
+          [
+            "16:30",
             "20:00"
           ]
         ],
         "thu": [
           [
-            "07:00",
-            "14:00"
+            "09:00",
+            "10:00"
           ],
           [
-            "16:00",
+            "11:00",
+            "13:30"
+          ],
+          [
+            "16:30",
             "20:00"
           ]
         ],
         "fri": [
           [
-            "07:00",
-            "14:00"
+            "09:00",
+            "10:00"
           ],
           [
-            "16:00",
+            "11:00",
+            "13:30"
+          ],
+          [
+            "16:30",
             "20:00"
           ]
         ],
@@ -64,7 +84,7 @@
             "13:00"
           ],
           [
-            "16:00",
+            "16:30",
             "20:00"
           ]
         ],
@@ -81,7 +101,7 @@
       },
       "exceptions": [],
       "notes": "Closed between meals; those gaps are already excluded. The page also lists Fast Sunday: 17:00-19:00 and Holidays: 08:00-14:00, 16:00-20:00, without dates — check it around holidays and the first Sunday of the month.",
-      "stale": true
+      "stale": false
     },
     {
       "id": "cardio-room",
@@ -91,56 +111,52 @@
       "hours": {
         "mon": [
           [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
             "09:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "tue": [
           [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
             "09:00",
-            "11:00"
-          ],
-          [
-            "12:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "wed": [
           [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
             "09:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "thu": [
           [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
             "09:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "fri": [
           [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
             "09:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "sat": [
@@ -153,7 +169,7 @@
       },
       "exceptions": [],
       "notes": "Cleaning and faculty-hour closures are already excluded from the times shown.",
-      "stale": true
+      "stale": false
     },
     {
       "id": "mckay-gym",
@@ -201,7 +217,7 @@
       },
       "exceptions": [],
       "notes": "Free play. Requires a valid physical BYUH ID. The page warns the schedule changes without notice for university events, FHE, club events, weather and staffing. Monday evenings end at 7:45 pm. Sunday closed and Saturday hours are assumed — the page does not break the week down.",
-      "stale": true
+      "stale": false
     },
     {
       "id": "fitness-center",
@@ -211,79 +227,7 @@
       "hours": {
         "mon": [
           [
-            "05:00",
-            "08:00"
-          ],
-          [
-            "09:00",
-            "11:00"
-          ],
-          [
-            "01:00",
-            "17:00"
-          ],
-          [
-            "18:00",
-            "22:00"
-          ]
-        ],
-        "tue": [
-          [
-            "05:00",
-            "08:00"
-          ],
-          [
-            "09:00",
-            "11:00"
-          ],
-          [
-            "13:00",
-            "17:00"
-          ],
-          [
-            "18:00",
-            "22:00"
-          ]
-        ],
-        "wed": [
-          [
-            "05:00",
-            "08:00"
-          ],
-          [
-            "09:00",
-            "11:00"
-          ],
-          [
-            "13:00",
-            "17:00"
-          ],
-          [
-            "18:00",
-            "22:00"
-          ]
-        ],
-        "thu": [
-          [
-            "05:00",
-            "08:00"
-          ],
-          [
-            "09:00",
-            "11:00"
-          ],
-          [
-            "13:00",
-            "17:00"
-          ],
-          [
-            "18:00",
-            "22:00"
-          ]
-        ],
-        "fri": [
-          [
-            "05:00",
+            "06:00",
             "08:00"
           ],
           [
@@ -291,8 +235,84 @@
             "12:00"
           ],
           [
-            "15:00",
-            "22:00"
+            "12:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "08:00"
+          ],
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "12:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "08:00"
+          ],
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "12:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "08:00"
+          ],
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "12:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "08:00"
+          ],
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "12:00",
+            "13:00"
+          ],
+          [
+            "13:00",
+            "21:00"
           ]
         ],
         "sat": [
@@ -305,7 +325,7 @@
       },
       "exceptions": [],
       "notes": "Cleaning and faculty-hour closures are already excluded from the times shown.",
-      "stale": true
+      "stale": false
     },
     {
       "id": "fitness-studio",
@@ -315,56 +335,52 @@
       "hours": {
         "mon": [
           [
-            "05:00",
+            "06:00",
             "14:00"
           ],
           [
             "15:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "tue": [
           [
-            "05:00",
-            "11:00"
-          ],
-          [
-            "12:00",
+            "06:00",
             "14:00"
           ],
           [
             "15:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "wed": [
           [
-            "05:00",
+            "06:00",
             "14:00"
           ],
           [
             "15:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "thu": [
           [
-            "05:00",
+            "06:00",
             "14:00"
           ],
           [
             "15:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "fri": [
           [
-            "05:00",
+            "06:00",
             "14:00"
           ],
           [
             "15:00",
-            "22:00"
+            "21:00"
           ]
         ],
         "sat": [
@@ -377,7 +393,7 @@
       },
       "exceptions": [],
       "notes": "Cleaning and faculty-hour closures are already excluded from the times shown.",
-      "stale": true
+      "stale": false
     },
     {
       "id": "joseph-f-smith-library",
@@ -566,7 +582,7 @@
         }
       ],
       "notes": "Closed Sundays and during devotionals. Academic Computing Lab: Library: Mon - Thur: 7:00 am - 11:45 pmFri: 7:00 am - 7:45 pmSat: 9:00 am - 2:45 pm Makerspace: Mon - Thu: 8:30 am - 10:00 pmFri: 8:30 am - 8:00 pm Circulation Desk: Mon - Thur: 7:00 am - 11:50 pmFri: 7:00 am - 7:50 pmSat: 9:00 am - 2:50 pm Pacific Islands Collection: Mon - Thur: 9:00 am - 11:45 pmFri: 9:00 am - 7:45 pmSat: 9:00 am - 2:45 pmHolidays & Semester Breaks: 8:00 am - 4:50 pmPhone: (808) 675-3867 (opens in a new tab) University Archives: Mon - Fri: 9:00 am - 5:00 pmSat: ClosedClosed: DevotionalsEmail: archives@byuh.edu (opens in a new tab)Phone: (808) 675-3868 (opens in a new tab)",
-      "stale": true
+      "stale": false
     },
     {
       "id": "turf-field",
@@ -614,7 +630,7 @@
       },
       "exceptions": [],
       "notes": "Free play. Requires a valid physical BYUH ID. The page warns the schedule changes without notice for university events, FHE, club events, weather and staffing. Monday evenings end at 7:45 pm. Sunday closed and Saturday hours are assumed — the page does not break the week down.",
-      "stale": true
+      "stale": false
     }
   ]
 }
